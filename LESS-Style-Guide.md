@@ -6,7 +6,8 @@
 
 ### Naming
 * We use only classes, no IDs in stylesheets (ID symbol — _#_ — is kept for mixin naming only).
-* Class names contain only lowercase hyphen-separated alphanumerical words. Regex is `/([a-z0-9]+)(-\1)*/`.
+* Class names contain only lowercase hyphen-separated alphanumerical words. Regex is `/([a-z0-9]+)(-[a-z0-9]+)*/`.
+* Minimum length of a class name is 2 symbols, maximum is 24.
 * Naming semantics should have name first and modifications last (e.g. `fade` and `fade-fast`).
 * Classes, pseudo-classes, etc. goes in the alphabetical order:
   * `.a.b.c:hover:visited` is **good**;
