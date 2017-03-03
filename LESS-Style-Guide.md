@@ -54,6 +54,7 @@
     background-image: url('...');
 }
 ```
+* Order is: first extend, then mixins, then selector's own rules.
 
 ### Variables
 * Tend to use only vars from a global scope or those which are declared within a file (not inside a scope).
