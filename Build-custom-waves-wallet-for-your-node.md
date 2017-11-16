@@ -15,4 +15,4 @@ Then build a distribution with
 
 `grunt distr`
 
-the compiled distribution will be in the folder /distr/testnet. You can open distr/testnet/index.html in your browser and enjoy!
+the compiled distribution will be in the folder `./distr/testnet`. You can open `./distr/testnet/index.html` in your browser and enjoy!
