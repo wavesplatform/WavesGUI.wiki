@@ -2,10 +2,8 @@ Suppose we are working in ubuntu (in other systems should be similar)
 
 ```
 sudo apt-get install nodejs npm git
-mkdir cbk
-cd cbk
-git clone git@github.com:wavesplatform/WavesGUI.git ./
-
+git clone git@github.com:wavesplatform/WavesGUI.git
+cd WavesGUI
 npm install
 ```
 
