@@ -62,4 +62,4 @@ In this case you need to know how chain parameters work. The network uses
 setting of your node. You also have to change [node address](https://github.com/wavesplatform/WavesGUI/blob/master/Gruntfile.js#L101). 
 Please make sure that this address is accessible from your customers' machines. Modification of 
 [network name](https://github.com/wavesplatform/WavesGUI/blob/master/Gruntfile.js#L99) parameter is optional, 
-but feel free to change it to something more meaningful for you case.
+but feel free to change it to something more meaningful to you.
